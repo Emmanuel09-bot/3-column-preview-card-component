@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+.container {
+    background-color: rgb(14, 14, 14);
+    width: 80%;
+    height: 500px;
+    padding: 20px;
+    display: grid;
+    text-align: center;
+    gap: 20px;
+    column-gap: 20px;
+}
+.item {
+    background-color: #FFF;
+}
+.one {
+    grid-column: 1/4;
+}
+.two {
+    grid-row: 2/6;
+}
+.eight {
+    grid-column: 1/4;
+}
+.five {
+    grid-row: 2/5;
+    grid-column: 3/4;
+}
+.seven {
+    grid-column: 2/4;
+}
+.four {
+    grid-row: 2/2;
+}

@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: hsl(0, 0%, 95%);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.temi {
+    background-color: hsl(31, 77%, 52%);
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    border: 30px;
+    padding: 40px;
+    border-radius: 8px 1px 1px 8px;
+    margin-top: 40px;
+    height: 350px;
+}
+.temi2 {
+    background-color: hsl(184, 100%, 22%);
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    border: 30px;
+    padding: 40px;
+    margin-top: 40px;
+    height: 350px;
+}
+.temi3 {
+    background-color: hsl(179, 100%, 13%);
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    border: 30px;
+    padding: 40px;
+    margin-top: 40px;
+    height: 350px;
+    border-radius: 1px 8px 8px 1px;
+}
+.red {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    color: hsl(0, 0%, 95%);
+}
+.pink {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    color: hsl(0, 0%, 95%);
+}
+.rob {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    color: hsl(0, 0%, 95%);
+}
+.sam {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 90px;
+    border: 50px;
+    border-radius: 20px;
+    background-color: hsl(0, 0%, 95%);
+    padding: 10px;
+    padding-left: 10px;
+    color: hsl(31, 77%, 52%);;
+}
+.sam2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 90px;
+    border: 50px;
+    background-color: hsl(0, 0%, 95%);
+    border-radius: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    padding-left: 10px;
+    color: hsl(184, 100%, 22%);
+}
+.sam3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 90px;
+    border: 50px;
+    background-color: hsl(0, 0%, 95%);
+    padding: 10px;
+    border-radius: 20px;
+    padding-left: 10px;
+    color: hsl(179, 100%, 13%);
+}
+p {
+    color: hsla(0, 0%, 100%, 0.75);
+}
+
